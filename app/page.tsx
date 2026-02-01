@@ -125,7 +125,7 @@ export default function Portfolio() {
                 <span className="bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent">
                   data science
                 </span>{" "}
-                and machine learning
+                and application development
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
@@ -133,8 +133,7 @@ export default function Portfolio() {
                 transition={{ delay: 0.4 }}
                 className="text-lg text-slate-600 mb-8 leading-relaxed max-w-lg"
               >
-                Informatics Engineering student experienced in web development, machine learning, and data analysis.
-                Enthusiastic about solving real problems with technology and always eager to learn and collaborate.
+                Informatics Engineering graduate with experience in data analysis, machine learning, and application development through academic and industry projects.
               </motion.p>
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -443,7 +442,7 @@ export default function Portfolio() {
                 {/* Header Info */}
                 <div className="space-y-4">
                   <h3 className="text-3xl font-bold text-gray-800">Hawarizmi Ummul Adzkia</h3>
-                  <p className="text-xl text-purple-500 font-semibold">Informatics Engineering Student</p>
+                  <p className="text-xl text-purple-500 font-semibold">Informatics Engineering Graduate</p>
                   <div className="flex items-center space-x-2 text-gray-600">
                     <MapPin className="w-5 h-5 text-purple-400" />
                     <span>Sukabumi, Indonesia</span>
@@ -457,7 +456,7 @@ export default function Portfolio() {
                     <h4 className="text-xl font-bold text-gray-800">My Journey</h4>
                   </div>
                   <p className="text-gray-600 leading-relaxed">
-                    As an Informatics Engineering student, I am passionate about transforming ideas into meaningful digital solutions. My background spans web development, machine learning, and data analysis, all supported by a strong curiosity and a drive to create positive impact.
+                    As an Informatics Engineering fresh graduate, I have experience working on academic and industry projects involving data analysis, web development, and machine learning. I am accustomed to understanding requirements and translating them into practical digital solutions that support real needs.
                   </p>
                 </div>
 
@@ -468,7 +467,7 @@ export default function Portfolio() {
                     <h4 className="text-xl font-bold text-gray-800">What Drives Me</h4>
                   </div>
                   <p className="text-gray-600 leading-relaxed">
-                    I am committed to using technology to solve real-world challenges and enhance people's lives. Whether developing intuitive web applications or building machine learning models, my focus is always on creating solutions that deliver genuine value.</p>
+                    I aim to use technology to address real-world challenges by developing practical and reliable solutions. My work focuses on building web applications and applying machine learning techniques to support needs that deliver clear and meaningful value.</p>
                 </div>
 
                 {/* Currently */}
@@ -478,7 +477,7 @@ export default function Portfolio() {
                     <h4 className="text-xl font-bold text-gray-800">Currently</h4>
                   </div>
                   <p className="text-gray-600 leading-relaxed">
-                    I am actively seeking internship opportunities and collaborations in machine learning or web development. I am eager to learn from industry professionals and contribute to impactful, innovative projects.
+                    I am currently seeking entry-level opportunities or project collaborations in data analysis, artificial intelligence, or software development. I am interested in learning from industry professionals while contributing to projects that have clear objectives and practical impact.
                   </p>
                 </div>
 
@@ -522,19 +521,19 @@ export default function Portfolio() {
             {[
               {
                 category: "Programming Languages",
-                skills: ["Python 🐍", "JavaScript ⚡", "C/C++ 💻", "SQL 🗃️", "PHP 🌐"],
+                skills: ["Python ", "JavaScript ", "C/C++ ", "SQL ", "PHP "],
               },
               {
                 category: "Web Development",
-                skills: ["React ⚛️", "Laravel 🎯", "HTML/CSS 🎨", "Tailwind 💨", "Bootstrap 📱"],
+                skills: ["React ", "Laravel ", "HTML/CSS ", "Tailwind ", "Bootstrap "],
               },
               {
                 category: "ML/Data Science",
-                skills: ["TensorFlow 🧠", "Pandas 🐼", "Scikit-learn 📊", "NumPy 🔢", "Matplotlib 📈"],
+                skills: ["TensorFlow ", "Pandas ", "Scikit-learn ", "NumPy ", "Matplotlib "],
               },
               {
                 category: "Tools & Others",
-                skills: ["Git 🔧", "AWS ☁️", "Figma 🎨", "Linux 🐧", "Docker 🐳"],
+                skills: ["Git ", "AWS ", "Figma ", "Linux ", "Docker "],
               },
             ].map((category, index) => (
               <Card
@@ -619,7 +618,7 @@ export default function Portfolio() {
                     "Completed an industry-driven machine learning curriculum mentored by leading tech professionals",
                     "Built end-to-end ML pipelines to solve real-world AI challenges",
                     "Gained expertise in supervised and unsupervised learning and model deployment",
-                    "Collaborated on peer-based projects, achieving a 95% completion rate",
+                    "Collaborated on peer-based projects and completed multiple machine learning assignments within the program",
                   ],
                 },
               ].map((exp, index) => (
